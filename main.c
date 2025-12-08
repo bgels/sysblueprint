@@ -16,7 +16,7 @@
 #include <sys/sem.h>
 #include <sys/shm.h>
 
-#define KEY 0412
+#define KEY 0000
 
 union semun {
     int val;
