@@ -1,1 +1,1 @@
-## For Mr.K's labs
+## Standard C file blueprint Mr.K's systems labs and projects
